@@ -28,9 +28,9 @@
 Contact me: tenymakuach@gmail.com
 </pre>
 
-### - Learning: 
-- Machine learning
-- CNN
+### - Currently Optimizing on: 
+- Machine Structure and Assembly
+- Deep Neural Networks(DNN)
 - Databases
 - Servers
 - Data Structures and Algorithms
