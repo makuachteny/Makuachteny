@@ -21,9 +21,9 @@
 </div>
 
 ### :woman_technologist: About Me :
-- Web Developer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30px">
-- Graphics designer <img src="https://media.giphy.com/media/bRraehyosSf4vGEDiH/giphy.gif" width="20px" align="center">
-- Data Analyst <img src="https://media.giphy.com/media/d9TfKDPiVhAibO8zTI/giphy.gif" width="60px" align="center">
+- FullStack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30px">
+- Machine Learning Engineer <img src="https://media.giphy.com/media/bRraehyosSf4vGEDiH/giphy.gif" width="20px" align="center">
+- Data Scientist <img src="https://media.giphy.com/media/d9TfKDPiVhAibO8zTI/giphy.gif" width="60px" align="center">
 <pre>
 Contact me: tenymakuach@gmail.com
 </pre>
