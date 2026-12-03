@@ -35,24 +35,6 @@ $ ls ~/learning
 deep-neural-networks/  databases/  servers/  data-structures-and-algorithms/
 ```
 
-<!-- ───────────────────────────── SYSTEMS ───────────────────────────── -->
-## ⚙️ Under the hood
-
-Systems and CS fundamentals I've built from scratch.
-
-| Project | What it does | Built with |
-|---|---|---|
-| **Universal Machine** | A 32-bit virtual machine: 8 registers, segmented memory and a 14-instruction ISA, profiled and tuned for speed | `C` `gdb` |
-| **UM assembly calculator** | A stack-based RPN calculator written in assembly that runs on the VM above | `UM assembly` |
-| **Lossy image compressor** | Converts RGB to component video, applies a discrete cosine transform on 2×2 blocks, quantizes, and bit-packs each block into a 32-bit codeword | `C` |
-| **Cache-locality study** | Image rotations over row-major, column-major and blocked arrays to measure how memory layout drives cache misses | `C` |
-| **Binary bomb** | Reverse-engineered an x86-64 binary phase by phase from its disassembly | `x86-64` `gdb` |
-| **zap** | File compressor using Huffman coding: builds the tree, serializes it, encodes to a bitstream and back | `C++` |
-| **gerp** | `grep`-style search that indexes a whole directory tree into a custom hash table for fast word lookups | `C++` |
-| **Network intrusion alarm** | Sniffs live traffic or reads pcaps and flags NULL, FIN and Xmas scans, Nikto, and credentials sent in plaintext | `Python` `Scapy` |
-
-<sub>Coursework, so the code stays private under the course policy. Happy to walk through any of it.</sub>
-
 <!-- ───────────────────────────── ML ───────────────────────────── -->
 ## 🧠 Machine learning
 
