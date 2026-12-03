@@ -110,39 +110,60 @@ deep-neural-networks/  databases/  servers/  data-structures-and-algorithms/
 <!-- ───────────────────────────── STACK ───────────────────────────── -->
 ## 🛠️ Toolbox
 
-<p align="center">
-  <b>Languages</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,ts,js,r,dart&perline=7" alt="C, C++, Python, TypeScript, JavaScript, R, Dart"/>
-  <br/>
-  <img src="https://img.shields.io/badge/x86--64%20Assembly-0F172A?style=for-the-badge&logo=intel&logoColor=38BDF8" alt="x86-64 Assembly"/>
-  <img src="https://img.shields.io/badge/SQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=38BDF8" alt="SQL"/>
-</p>
-
-<p align="center">
-  <b>Systems &amp; tooling</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=linux,bash,docker,git,github,vscode&perline=6" alt="Linux, Bash, Docker, Git, GitHub, VS Code"/>
-  <br/>
-  <img src="https://img.shields.io/badge/GDB-0F172A?style=for-the-badge&logo=gnu&logoColor=38BDF8" alt="GDB"/>
-  <img src="https://img.shields.io/badge/Make-0F172A?style=for-the-badge&logo=cmake&logoColor=38BDF8" alt="Make"/>
-  <img src="https://img.shields.io/badge/Wireshark-0F172A?style=for-the-badge&logo=wireshark&logoColor=38BDF8" alt="Wireshark"/>
-</p>
-
-<p align="center">
-  <b>Machine learning &amp; data</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&perline=3" alt="PyTorch, TensorFlow, scikit-learn"/>
-  <br/>
-  <img src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=38BDF8" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=38BDF8" alt="pandas"/>
-  <img src="https://img.shields.io/badge/Jupyter-0F172A?style=for-the-badge&logo=jupyter&logoColor=38BDF8" alt="Jupyter"/>
-</p>
-
-<p align="center">
-  <b>Web, databases &amp; cloud</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,tailwind,flutter,postgres,mysql,mongodb,firebase,vercel&perline=11" alt="React, Next.js, Node.js, FastAPI, Tailwind, Flutter, PostgreSQL, MySQL, MongoDB, Firebase, Vercel"/>
-  <br/>
-  <img src="https://img.shields.io/badge/CouchDB-0F172A?style=for-the-badge&logo=apachecouchdb&logoColor=38BDF8" alt="CouchDB"/>
-  <img src="https://img.shields.io/badge/DigitalOcean-0F172A?style=for-the-badge&logo=digitalocean&logoColor=38BDF8" alt="DigitalOcean"/>
-</p>
+<div align="center">
+<table>
+  <tr>
+    <td align="right" width="150"><b>Languages</b></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=c" width="44" height="44" alt="C"/><br/><sub>C</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=cpp" width="44" height="44" alt="C++"/><br/><sub>C++</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=py" width="44" height="44" alt="Python"/><br/><sub>Python</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=ts" width="44" height="44" alt="TypeScript"/><br/><sub>TypeScript</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=js" width="44" height="44" alt="JavaScript"/><br/><sub>JavaScript</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=r" width="44" height="44" alt="R"/><br/><sub>R</sub></td>
+    <td align="center" width="88"><img src="assets/icons/asm.svg" width="44" height="44" alt="Assembly"/><br/><sub>Assembly</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="150"><b>Systems &amp; tooling</b></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=linux" width="44" height="44" alt="Linux"/><br/><sub>Linux</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=bash" width="44" height="44" alt="Bash"/><br/><sub>Bash</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git"/><br/><sub>Git</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=github" width="44" height="44" alt="GitHub"/><br/><sub>GitHub</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=docker" width="44" height="44" alt="Docker"/><br/><sub>Docker</sub></td>
+    <td align="center" width="88"><img src="assets/icons/gdb.svg" width="44" height="44" alt="GDB"/><br/><sub>GDB</sub></td>
+    <td align="center" width="88"><img src="assets/icons/wireshark.svg" width="44" height="44" alt="Wireshark"/><br/><sub>Wireshark</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="150"><b>Machine learning &amp; data</b></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=pytorch" width="44" height="44" alt="PyTorch"/><br/><sub>PyTorch</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=tensorflow" width="44" height="44" alt="TensorFlow"/><br/><sub>TensorFlow</sub></td>
+    <td align="center" width="88"><img src="assets/icons/keras.svg" width="44" height="44" alt="Keras"/><br/><sub>Keras</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=sklearn" width="44" height="44" alt="scikit-learn"/><br/><sub>scikit-learn</sub></td>
+    <td align="center" width="88"><img src="assets/icons/numpy.svg" width="44" height="44" alt="NumPy"/><br/><sub>NumPy</sub></td>
+    <td align="center" width="88"><img src="assets/icons/pandas.svg" width="44" height="44" alt="pandas"/><br/><sub>pandas</sub></td>
+    <td align="center" width="88"><img src="assets/icons/jupyter.svg" width="44" height="44" alt="Jupyter"/><br/><sub>Jupyter</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="150"><b>Web &amp; mobile</b></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=react" width="44" height="44" alt="React"/><br/><sub>React</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=nextjs" width="44" height="44" alt="Next.js"/><br/><sub>Next.js</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=nodejs" width="44" height="44" alt="Node.js"/><br/><sub>Node.js</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=fastapi" width="44" height="44" alt="FastAPI"/><br/><sub>FastAPI</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=tailwind" width="44" height="44" alt="Tailwind"/><br/><sub>Tailwind</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=flutter" width="44" height="44" alt="Flutter"/><br/><sub>Flutter</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=dart" width="44" height="44" alt="Dart"/><br/><sub>Dart</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="150"><b>Databases &amp; cloud</b></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=postgres" width="44" height="44" alt="PostgreSQL"/><br/><sub>PostgreSQL</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=mysql" width="44" height="44" alt="MySQL"/><br/><sub>MySQL</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=mongodb" width="44" height="44" alt="MongoDB"/><br/><sub>MongoDB</sub></td>
+    <td align="center" width="88"><img src="assets/icons/couchdb.svg" width="44" height="44" alt="CouchDB"/><br/><sub>CouchDB</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=firebase" width="44" height="44" alt="Firebase"/><br/><sub>Firebase</sub></td>
+    <td align="center" width="88"><img src="https://skillicons.dev/icons?i=vercel" width="44" height="44" alt="Vercel"/><br/><sub>Vercel</sub></td>
+    <td align="center" width="88"><img src="assets/icons/digitalocean.svg" width="44" height="44" alt="DigitalOcean"/><br/><sub>DigitalOcean</sub></td>
+  </tr>
+</table>
+</div>
 
 <!-- ───────────────────────────── STATS ───────────────────────────── -->
 ## 📈 Activity
