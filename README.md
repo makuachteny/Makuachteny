@@ -1,9 +1,5 @@
 <!-- ───────────────────────────── HEADER ───────────────────────────── -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F2027,50:203A43,100:2C5364&text=Makuach%20Teny%20Gatluak&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Full-stack%20%C2%B7%20Machine%20Learning%20%C2%B7%20Data%20Science&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Makuach Teny Gatluak"/>
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Computer+Science+%40+Tufts+University;Wrote+a+32-bit+virtual+machine+in+C;CNNs%2C+RNNs+and+LSTMs+in+Python;Offline-first+apps+that+sync+over+bad+networks;Reading+packets%2C+disassembly+and+stack+traces" alt="Computer Science at Tufts. Systems, machine learning, full-stack."/>
 </p>
 
